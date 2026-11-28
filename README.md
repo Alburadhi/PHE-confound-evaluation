@@ -2,9 +2,9 @@
 
 Patient-level splits, evaluation code and per-case results for the paper accepted at ICCVIT 2026.
 
-Ahmed Waleed Hatem Alburadhi<sup>1,2</sup>, Frank Kulwa<sup>1</sup>, Muhammad Hasnain<sup>1</sup>, Damilola Ogunsona<sup>1</sup>, Chen Li<sup>1,</sup>\*
-<sup>1</sup> Microscopic Image and Medical Image Analysis Group, Northeastern University, Shenyang, China
-<sup>2</sup> Al-Hakeem General Hospital, Najaf Health Directorate, Ministry of Health, Najaf, Iraq
+Ahmed Waleed Hatem Alburadhi<sup>1,2</sup>, Frank Kulwa<sup>1</sup>, Muhammad Hasnain<sup>1</sup>, Damilola Ogunsona<sup>1</sup>, Chen Li<sup>1,\*</sup><br>
+<sup>1</sup> Microscopic Image and Medical Image Analysis Group, Northeastern University, Shenyang, China<br>
+<sup>2</sup> Al-Hakeem General Hospital, Najaf Health Directorate, Ministry of Health, Najaf, Iraq<br>
 \*Corresponding author: lichen@bme.neu.edu.cn
 
 ## What is in this repository
